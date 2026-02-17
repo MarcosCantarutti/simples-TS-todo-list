@@ -5,18 +5,26 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/vite.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>todo-list</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+  <title>Todo List - Stay Organized</title>
 </head>
 
 <body>
   <div id="app">
+    <header class="app-header">
+      <h1>✨ Todo List</h1>
+      <p class="app-subtitle">Stay organized and get things done</p>
+    </header>
+
     <form>
-      <input type="text" id="input-task">
-      <button type="submit" id="btn-task">Add</button>
+      <input type="text" id="input-task" placeholder="What needs to be done?">
+      <button type="submit" id="btn-task">Add Task</button>
     </form>
 
     <ul id="list"></ul>
-
   </div>
   <script type="module" src="/src/main.ts"></script>
 </body>
